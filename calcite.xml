@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<manifest>
+    <remote name="vanadium"
+            fetch="https://gitlab.com/vanadium-oss/"
+            revision="calcite" />
+    <remote name="lineage"
+            fetch="https://github.com/LineageOS/" />
+
+    <!-- Device -->
+    <project name="sm8550/motorola/rtwo/paranoid/android_device_motorola_rtwo.git" path="device/motorola/rtwo" remote="vanadium" />
+    <project name="sm8550/motorola/rtwo/paranoid/android_device_motorola_rtwo-kernel.git" path="device/motorola/rtwo-kernel" remote="vanadium" />
+
+    <!-- Bootable -->
+    <remove-project name="Project-PenguinOS/bootable_recovery" />
+    <project name="sm8550/motorola/rtwo/paranoid/android_bootable_recovery.git" path="bootable/recovery" remote="vanadium" />
+
+    <!-- Hardware -->
+    <project name="sm8550/motorola/rtwo/paranoid/android_hardware_motorola.git" path="hardware/motorola" remote="vanadium" />
+    <remove-project name="platform/external/ant-wireless/hidl" />
+    <project name="android_external_ant-wireless_hidl" path="external/ant-wireless/hidl" remote="lineage" revision="lineage-24.0" />
+    <project name="android_hardware_qcom_audio-ar" path="vendor/qcom/opensource/audio-hal/primary-hal" remote="lineage" revision="lineage-24.0-caf-sm8550" />
+    <remove-project name="platform/hardware/qcom/bootctrl" />
+    <project name="sm8550/motorola/rtwo/paranoid/android_hardware_qcom_bootctrl.git" path="hardware/qcom/bootctrl" remote="vanadium" />
+    <project name="sm8550/motorola/rtwo/paranoid/android_hardware_qcom_display.git" path="hardware/qcom/display" remote="vanadium" />
+    <project name="android_vendor_qcom_opensource_agm" path="vendor/qcom/opensource/agm" remote="lineage" revision="lineage-24.0-caf-sm8550" />
+    <project name="android_vendor_qcom_opensource_arpal-lx" path="vendor/qcom/opensource/pal" remote="lineage" revision="lineage-24.0-caf-sm8550" />
+    <project name="android_vendor_qcom_opensource_audioreach-graphservices" path="vendor/qcom/opensource/audioreach-graphservices" remote="lineage" revision="lineage-24.0-caf-sm8550" />
+
+    <!-- Vendor -->
+    <project name="sm8550/motorola/rtwo/paranoid/proprietary_vendor_motorola_rtwo.git" path="vendor/motorola/rtwo" remote="vanadium" />
+    <remove-project name="platform/vendor/qcom-opensource/recovery-ext" />
+    <project name="sm8550/motorola/rtwo/paranoid/android_vendor_qcom-opensource_recovery-ext.git" path="vendor/qcom/opensource/recovery-ext" remote="vanadium" />
+</manifest>
