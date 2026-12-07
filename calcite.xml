@@ -1,5 +1,6 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <manifest>
+    <remote name="isma" fetch="ssh://git@github.com/2490Isma/" revision="penguin-17-rtwo" />
     <remote name="vanadium"
             fetch="https://gitlab.com/vanadium-oss/"
             revision="calcite" />
@@ -7,8 +8,8 @@
             fetch="https://github.com/LineageOS/" />
 
     <!-- Device -->
-    <project name="sm8550/motorola/rtwo/paranoid/android_device_motorola_rtwo.git" path="device/motorola/rtwo" remote="vanadium" />
-    <project name="sm8550/motorola/rtwo/paranoid/android_device_motorola_rtwo-kernel.git" path="device/motorola/rtwo-kernel" remote="vanadium" />
+    <project name="device_motorola_rtwo" path="device/motorola/rtwo" remote="isma" />
+    <project name="device_motorola_rtwo-kernel" path="device/motorola/rtwo-kernel" remote="isma" />
 
     <!-- Bootable -->
     <remove-project name="Project-PenguinOS/bootable_recovery" />
@@ -18,7 +19,7 @@
     <project name="sm8550/motorola/rtwo/paranoid/android_hardware_motorola.git" path="hardware/motorola" remote="vanadium" />
     <remove-project name="platform/external/ant-wireless/hidl" />
     <project name="android_external_ant-wireless_hidl" path="external/ant-wireless/hidl" remote="lineage" revision="lineage-24.0" />
-    <project name="android_hardware_qcom_audio-ar" path="vendor/qcom/opensource/audio-hal/primary-hal" remote="lineage" revision="lineage-24.0-caf-sm8550" />
+    <project name="vendor_qcom_opensource_audio-hal_primary-hal" path="vendor/qcom/opensource/audio-hal/primary-hal" remote="isma" />
     <remove-project name="platform/hardware/qcom/bootctrl" />
     <project name="sm8550/motorola/rtwo/paranoid/android_hardware_qcom_bootctrl.git" path="hardware/qcom/bootctrl" remote="vanadium" />
     <project name="sm8550/motorola/rtwo/paranoid/android_hardware_qcom_display.git" path="hardware/qcom/display" remote="vanadium" />
@@ -27,7 +28,25 @@
     <project name="android_vendor_qcom_opensource_audioreach-graphservices" path="vendor/qcom/opensource/audioreach-graphservices" remote="lineage" revision="lineage-24.0-caf-sm8550" />
 
     <!-- Vendor -->
-    <project name="sm8550/motorola/rtwo/paranoid/proprietary_vendor_motorola_rtwo.git" path="vendor/motorola/rtwo" remote="vanadium" />
+    <project name="vendor_motorola_rtwo" path="vendor/motorola/rtwo" remote="isma" />
     <remove-project name="platform/vendor/qcom-opensource/recovery-ext" />
     <project name="sm8550/motorola/rtwo/paranoid/android_vendor_qcom-opensource_recovery-ext.git" path="vendor/qcom/opensource/recovery-ext" remote="vanadium" />
+
+    <!-- PenguinOS 17 Custom Mods (AGSL / LunarisDolby / Blume Kernel) -->
+    <remove-project name="Project-PenguinOS/build_soong" />
+    <project name="android_build_soong" path="build/soong" remote="isma">
+        <linkfile src="root.bp" dest="Android.bp" />
+        <linkfile src="bootstrap.bash" dest="bootstrap.bash" />
+    </project>
+    <remove-project name="Project-PenguinOS/frameworks_base" />
+    <project name="android_frameworks_base" path="frameworks/base" remote="isma" />
+    <remove-project name="AOSPA/android_kernel_configs" />
+    <project name="android_kernel_configs" path="kernel/configs" remote="isma" />
+    <remove-project name="Project-PenguinOS/penguin_packages_apps_PenguinLaboratory" />
+    <project name="packages_apps_PenguinLaboratory" path="packages/apps/PenguinLaboratory" remote="isma" />
+    <remove-project name="Project-PenguinOS/penguin_packages_apps_PenguinSystemUI" />
+    <project name="packages_apps_PenguinSystemUI" path="packages/apps/PenguinSystemUI" remote="isma" />
+    <remove-project name="Project-PenguinOS/packages_apps_Settings" />
+    <project name="packages_apps_Settings" path="packages/apps/Settings" remote="isma" />
+    <project name="hardware_dolby" path="hardware/dolby" remote="isma" />
 </manifest>
