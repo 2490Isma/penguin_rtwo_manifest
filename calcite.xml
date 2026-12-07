@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <manifest>
-    <remote name="isma" fetch="ssh://git@github.com/2490Isma/" revision="penguin-17-rtwo" />
+    <remote name="isma" fetch="https://github.com/2490Isma/" revision="penguin-17-rtwo" />
     <remote name="vanadium"
             fetch="https://gitlab.com/vanadium-oss/"
             revision="calcite" />
