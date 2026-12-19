@@ -132,7 +132,7 @@
     <linkfile src="bootstrap.bash" dest="bootstrap.bash"/>
   </project>
   <project name="android_external_ant-wireless_hidl" path="external/ant-wireless/hidl" remote="lineage" revision="ce589dc08e4215b063bfac73eb7b9b52cf46d944" upstream="lineage-24.0" dest-branch="lineage-24.0" groups="local::calcite"/>
-  <project name="android_frameworks_base" path="frameworks/base" remote="isma" revision="3e5ee9d8ca849309a3f787467ebcc6855cc7d2c1" upstream="penguin-17-rtwo" dest-branch="penguin-17-rtwo" groups="local::calcite"/>
+  <project name="android_frameworks_base" path="frameworks/base" remote="isma" revision="968cf9824e181f38c2b15a249c2945702f127410" upstream="penguin-17-rtwo" dest-branch="penguin-17-rtwo" groups="local::calcite"/>
   <project name="android_kernel_configs" path="kernel/configs" remote="isma" revision="b7591e8cb356bd9dd72e1fd1c269063b5507a880" upstream="penguin-17-rtwo" dest-branch="penguin-17-rtwo" groups="local::calcite"/>
   <project name="android_vendor_qcom_opensource_agm" path="vendor/qcom/opensource/agm" remote="lineage" revision="22fc43ef509c84b66e06e66122c81bd35d528a0f" upstream="lineage-24.0-caf-sm8550" dest-branch="lineage-24.0-caf-sm8550" groups="local::calcite"/>
   <project name="android_vendor_qcom_opensource_arpal-lx" path="vendor/qcom/opensource/pal" remote="lineage" revision="c208a1b47cb1c4a89af5374d71a69bef4628e767" upstream="lineage-24.0-caf-sm8550" dest-branch="lineage-24.0-caf-sm8550" groups="local::calcite"/>
